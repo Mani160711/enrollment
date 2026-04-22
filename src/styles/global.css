@@ -1,0 +1,72 @@
+*{
+    padding:0px;
+    margin:0px;
+    font-family: 'Inter', sans-serif; /* Clean sans-serif font */
+  font-weight: 600;
+
+
+}
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    width:100%vw;
+    height:100px;
+    background-color:rgb(0, 0, 128);
+
+}
+#left{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+#right{
+    display:flex;
+    width:30%;
+    justify-content:space-evenly;
+    align-items:center;
+}
+#right h2{
+      color:white;
+}
+Link{
+  text-decoration:none;
+}
+/* From Uiverse.io by ahmed150up */ 
+
+
+#formparent{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  margin:75px;
+}
+#formparent form input{
+    padding:10px;
+    margin:10px;
+    border-radius:7px;
+}
+form{
+  background-color:whitesmoke;
+  border-radius:30px ;
+  padding:50px;
+  box-shadow:0 0 12px;
+
+}
+/* Container for the select */
+select {
+  width: 60%; /* It's narrower in your image */
+  border: 2px solid black; /* Thicker black border */
+  border-radius: 8px;
+  font-weight: bold;
+  padding: 10px;
+  align-self: flex-start; /* Aligns to the left */
+  margin-left: 15px;
+  margin:10px;
+}
+
+form h2{
+
+  margin:15px;
+}
